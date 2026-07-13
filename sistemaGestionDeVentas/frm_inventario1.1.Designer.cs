@@ -30,9 +30,9 @@
         {
             this.panel1 = new System.Windows.Forms.Panel();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            this.panel2 = new System.Windows.Forms.Panel();
             this.panel3 = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.tableLayoutPanel1.SuspendLayout();
             this.panel3.SuspendLayout();
             this.SuspendLayout();
@@ -60,15 +60,6 @@
             this.tableLayoutPanel1.Size = new System.Drawing.Size(784, 100);
             this.tableLayoutPanel1.TabIndex = 1;
             // 
-            // panel2
-            // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(244)))), ((int)(((byte)(250)))));
-            this.panel2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel2.Location = new System.Drawing.Point(200, 100);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(784, 461);
-            this.panel2.TabIndex = 2;
-            // 
             // panel3
             // 
             this.panel3.Controls.Add(this.label1);
@@ -77,6 +68,7 @@
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(778, 94);
             this.panel3.TabIndex = 0;
+            this.panel3.Paint += new System.Windows.Forms.PaintEventHandler(this.panel3_Paint);
             // 
             // label1
             // 
@@ -86,6 +78,15 @@
             this.label1.Size = new System.Drawing.Size(35, 13);
             this.label1.TabIndex = 0;
             this.label1.Text = "label1";
+            // 
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(244)))), ((int)(((byte)(250)))));
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel2.Location = new System.Drawing.Point(200, 100);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(784, 461);
+            this.panel2.TabIndex = 2;
             // 
             // frm_inventario1
             // 
