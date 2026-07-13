@@ -66,6 +66,9 @@ namespace sistemaGestionDeVentas.Properties {
         internal static System.Drawing.Bitmap inicio {
             get {
                 object obj = ResourceManager.GetObject("inicio", resourceCulture);
+        internal static System.Drawing.Bitmap Fondo_login {
+            get {
+                object obj = ResourceManager.GetObject("Fondo_login", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -76,6 +79,29 @@ namespace sistemaGestionDeVentas.Properties {
         internal static System.Drawing.Bitmap inventario {
             get {
                 object obj = ResourceManager.GetObject("inventario", resourceCulture);
+        internal static System.Drawing.Bitmap fondoiniciarsesion {
+            get {
+                object obj = ResourceManager.GetObject("fondoiniciarsesion", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconodelprogramaCONBORDES {
+            get {
+                object obj = ResourceManager.GetObject("iconodelprogramaCONBORDES", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconopro {
+            get {
+                object obj = ResourceManager.GetObject("iconopro", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -106,6 +132,9 @@ namespace sistemaGestionDeVentas.Properties {
         internal static System.Drawing.Bitmap producto {
             get {
                 object obj = ResourceManager.GetObject("producto", resourceCulture);
+        internal static System.Drawing.Bitmap login1 {
+            get {
+                object obj = ResourceManager.GetObject("login1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
