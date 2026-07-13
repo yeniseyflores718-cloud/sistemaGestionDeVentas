@@ -157,6 +157,13 @@
     <Content Include="recursos\proveedores.png" />
     <Content Include="recursos\reportes.png" />
     <Content Include="recursos\ventas.png" />
+    <None Include="Resources\proveedores1.png" />
+    <None Include="Resources\reportes1.png" />
+    <None Include="Resources\inventario1.png" />
+    <None Include="Resources\producto1.png" />
+    <None Include="Resources\ventas1.png" />
+    <None Include="Resources\inicio1.png" />
+    <None Include="Resources\logo1.png" />
     <None Include="Resources\salir2.png" />
     <None Include="Resources\proveedor2.png" />
     <None Include="Resources\inventario2.png" />
