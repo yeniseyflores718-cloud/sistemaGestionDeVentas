@@ -168,20 +168,6 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <Content Include="recursos\inicio.png" />
-    <Content Include="recursos\inventario.png" />
-    <Content Include="recursos\logo.png" />
-    <Content Include="recursos\producto.png" />
-    <Content Include="recursos\proveedores.png" />
-    <Content Include="recursos\reportes.png" />
-    <Content Include="recursos\ventas.png" />
-    <None Include="Resources\proveedores1.png" />
-    <None Include="Resources\reportes1.png" />
-    <None Include="Resources\inventario1.png" />
-    <None Include="Resources\producto1.png" />
-    <None Include="Resources\ventas1.png" />
-    <None Include="Resources\inicio1.png" />
-    <None Include="Resources\logo1.png" />
     <Content Include="recursos\inicio - Copia.png" />
     <None Include="Resources\iconodelprogramaCONBORDES.png" />
     <None Include="Resources\fondoiniciarsesion.png" />
